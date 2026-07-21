@@ -1,0 +1,136 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(to right, #5aeb3d, white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Khung login */
+.background {
+    width: 350px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+    .background a {
+        text-decoration: none;
+        color: white;
+    }
+    /* Tiêu đề */
+    .background h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    .background label {
+        display: block;
+        font-weight: 500;
+        margin-bottom: 5px;
+    }
+
+    .background input[type="text"],
+    .background input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    .background input:focus {
+        border-color: #667eea;
+        box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+    }
+
+    .background span {
+        text-align: right;
+    }
+
+.buttonCheck {
+    margin-top: 10px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn_dangnhap {
+    background: #667eea;
+    color: white;
+}
+
+    .btn_dangnhap:hover {
+        background: #cbd5e0;
+    }
+
+.btn_dangky {
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    box-sizing: border-box; /*padding không làm tràn khung */
+    line-height: normal; /*chữ căn giữa theo chiều dọc tốt hơn */
+    background: #667eea;
+    color: white;
+}
+
+    .btn_dangky:hover {
+        background: #cbd5e0;
+    }
+
+.error {
+    display: block;
+    color: red;
+    font-size: 13px;
+    min-height: 17px;
+}
+
+/* THÊM KÝ TỰ * ĐỎ */
+label::after {
+    content: " *";
+    color: red;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+    /* Thêm quay lại DN từ DK */
+    .center p {
+        margin-top: 5px;
+        font-size: 14px;
+        color: #888;
+    }
+
+    .center a {
+        font-size: 14px;
+        color: #667eea;
+    }
+
+        .center a:hover {
+            color: red;
+        }

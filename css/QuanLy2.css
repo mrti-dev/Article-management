@@ -1,0 +1,177 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background: #e9e6f5;
+    margin: 0;
+    padding: 40px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+}
+
+    .header p {
+        margin: 0;
+        flex: 1;
+    }
+
+    .header a {
+        text-decoration: none;
+        color: #7b68ee;
+        font-size: 24px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+        .header a:hover {
+            color: #5a4db8;
+        }
+
+    .header h2 {
+        margin: 0;
+        flex: 3;
+        text-align: center;
+        color: #333;
+    }
+
+    .header::after {
+        content: "";
+        flex: 1;
+    }
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Input */
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+}
+
+select,
+input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #ddd;
+    font-size: 14px;
+    outline: none;
+}
+
+    select:focus,
+    input:focus {
+        border-bottom-color: #7b68ee;
+    }
+
+.img-group {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+    .img-group input {
+        flex: 1;
+        height: 20px;
+        width: 40%;
+    }
+
+    .img-group img {
+        width: 200px;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 8px;
+        display: none;
+    }
+
+/*Ô nhập*/
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    text-align: left;
+}
+
+    textarea#tieude,
+    textarea#tomtat {
+        height: 60px;
+    }
+
+    textarea#noidung {
+        height: 200px;
+    }
+
+/* nền khung */
+.background {
+    width: 80%;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 8px;
+    padding: 30px 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+}
+/* Bảng */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #7b68ee;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #f0edff;
+}
+
+a {
+    color: #7b68ee;
+    font-weight: bold;
+}
+
+tr td:nth-child(1) {
+    text-align: center;
+}
+/* NÚt */
+.button {
+    display: flex;
+    justify-content: center;
+}
+
+.btn {
+    width: 50%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    background: #7b68ee;
+    color: white;
+    margin: 10px 10px;
+}
+
+    .btn:hover {
+        background: #cbd5e0;
+    }
+
+/*lỗi*/
+.error {
+    display: block;
+    min-height: 17px;
+    color: red;
+    font-size: 13px;
+}
