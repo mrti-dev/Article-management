@@ -224,12 +224,12 @@ namespace BTL.aspx
 
                 //NÚT SỬA 
                 row += "<td>";
-                row += "<button type='submit' name='edit' value='" + u.mabaibao + "'>Sửa</button>";
+                row += "<button type='submit' name='edit' value='" + u.mabaibao + "' aria-label='Sửa bài viết MB" + u.mabaibao + "'><i class='fa-regular fa-pen-to-square'></i> Sửa</button>";
                 row += "</td>";
 
-                //NÚT HỦY
+                //NÚT XÓA
                 row += "<td>";
-                row += "<button type='submit' name='delete' value='" + u.mabaibao + "'>Xóa</button>";
+                row += "<button type='submit' name='delete' value='" + u.mabaibao + "' aria-label='Xóa bài viết MB" + u.mabaibao + "' onclick='return confirm(\"Bạn có chắc muốn xóa bài viết này?\")'><i class='fa-regular fa-trash-can'></i> Xóa</button>";
                 row += "</td>";
                 row += "</tr>";
 

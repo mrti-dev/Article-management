@@ -50,17 +50,18 @@ namespace BTL.aspx
             }
 
             top.InnerHtml = $@"
-                <p class='type'>
-                    <a href='home.aspx'><i class='fa-solid fa-house'></i></a>
-                    <a href='home.aspx?theloai={bai.theloai}'><span> / {ten}</span></a>
-                </p>
-                <h1 class='title'>{bai.tieude}</h1>
-                <p class='date'>{bai.ngaydang:dd/MM/yyyy}</p>";
+                <nav class='breadcrumb' aria-label='Breadcrumb'>
+                    <a href='home.aspx'><i class='fa-solid fa-house'></i> Trang chủ</a>
+                    <span class='separator'>/</span>
+                    <a href='home.aspx?theloai={bai.theloai}'>{ten}</a>
+                </nav>";
 
             string text = "";
+            text += "<h1 class='title'>" + bai.tieude + "</h1>";
+            text += "<time class='date' datetime='" + bai.ngaydang.ToString("yyyy-MM-dd") + "'>" + bai.ngaydang.ToString("dd/MM/yyyy") + "</time>";
             text += "<p>" + bai.tomtat + "</p>";
-            text += "<img src='" + bai.anhnoibat + "' />";
-            text += "<textarea readonly class='text'>" + bai.noidung + "</textarea>";
+            text += "<figure><img src='" + bai.anhnoibat + "' alt='" + bai.tieude + "' loading='lazy' /></figure>";
+            text += "<div class='text' aria-label='Nội dung bài viết'>" + bai.noidung + "</div>";
 
             content.InnerHtml = text;
             hienLienQuan(bai.theloai);
@@ -80,16 +81,16 @@ namespace BTL.aspx
             {
 
                 relate.InnerHtml += $@"
-                <div class='grid-item'>
-                    <a href='detail.aspx?mabaibao={a.mabaibao}'>
-                        <img src='{a.anhnoibat}' />
+                <article class='grid-item'>
+                    <a href='detail.aspx?mabaibao={a.mabaibao}' aria-label='Đọc bài: {a.tieude}'>
+                        <img src='{a.anhnoibat}' alt='{a.tieude}' loading='lazy' />
 
                         <div class='content'>
-                            <p class='date'>{a.ngaydang:dd/MM/yyyy}</p>
+                            <time class='date' datetime='{a.ngaydang:yyyy-MM-dd}'>{a.ngaydang:dd/MM/yyyy}</time>
                             <span class='title'>{a.tieude}</span>
                         </div>
                     </a>
-                </div>";
+                </article>";
             }
         }
 
@@ -113,16 +114,16 @@ namespace BTL.aspx
             {
 
                 list.InnerHtml += $@"
-                <div class='grid-item'>
-                    <a href='detail.aspx?mabaibao={a.mabaibao}'>
-                        <img src='{a.anhnoibat}' />
+                <article class='grid-item'>
+                    <a href='detail.aspx?mabaibao={a.mabaibao}' aria-label='Đọc bài: {a.tieude}'>
+                        <img src='{a.anhnoibat}' alt='{a.tieude}' loading='lazy' />
 
                         <div class='content'>
-                            <p class='date'>{a.ngaydang:dd/MM/yyyy}</p>
+                            <time class='date' datetime='{a.ngaydang:yyyy-MM-dd}'>{a.ngaydang:dd/MM/yyyy}</time>
                             <span class='title'>{a.tieude}</span>
                         </div>
                     </a>
-                </div>";
+                </article>";
             }
         }
     }

@@ -128,6 +128,116 @@ namespace BTL
                 ngaydang = new DateTime(2026, 3, 30),
             });
 
+            baibao.Add(new article
+            {
+                mabaibao = 11,
+                tieude = "ĐT Việt Nam chốt danh sách 23 cầu thủ dự vòng loại Asian Cup 2027",
+                tomtat = "HLV Kim Sang Sik chính thức công bố danh sách 23 cầu thủ ĐT Việt Nam tham dự vòng loại Asian Cup 2027 với nhiều bất ngờ.",
+                noidung = "HLV Kim Sang Sik đã điền tên 23 cầu thủ vào danh sách chính thức tham dự vòng loại Asian Cup 2027. So với đợt tập trung trước, nhà cầm quân người Hàn Quốc có những sự điều chỉnh nhân sự đáng chú ý nhằm hướng đến mục tiêu giành vé dự VCK.\r\n\r\nĐáng chú ý, tiền đạo nhập tịch Xuân Son vẫn có tên trong danh sách bất chấp vấn đề thể lực. Bên cạnh đó, một số gương mặt trẻ như Nguyễn Thái Sơn, Nguyễn Văn Trường cũng được trao cơ hội. Ở hàng thủ, bộ đôi trung vệ Nguyễn Thanh Bình và Bùi Tiến Dũng tiếp tục đóng vai trò chủ chốt.\r\n\r\nĐT Việt Nam sẽ có hai trận đấu quan trọng gặp Malaysia và Bangladesh. Mục tiêu của thầy trò HLV Kim Sang Sik là giành trọn 6 điểm để nuôi hy vọng cạnh tranh vé dự VCK Asian Cup 2027.",
+                anhnoibat = "../image/anhMaBao1.jpg",
+                theloai = 1,
+                ngaydang = new DateTime(2026, 4, 1),
+            });
+
+            baibao.Add(new article
+            {
+                mabaibao = 12,
+                tieude = "Real Madrid trình làng 'siêu máy tính' mới giữa lúc khủng hoảng chấn thương",
+                tomtat = "Real Madrid đã chính thức ra mắt tiền vệ tân binh trong kỳ chuyển nhượng mùa đông, được kỳ vọng sẽ giải bài toán tuyến giữa đầy biến động.",
+                noidung = "Real Madrid vừa có sự bổ sung quan trọng ở khu vực trung tuyến khi chính thức ký hợp đồng với tiền vệ trẻ người Pháp, người được ví như 'siêu máy tính' nhờ khả năng đọc trận đấu siêu hạng. Bản hợp đồng có thời hạn 5 năm với mức phí chuyển nhượng lên tới 80 triệu euro.\r\n\r\nSự xuất hiện của tân binh này đến trong bối cảnh Real Madrid đang khủng hoảng chấn thương nghiêm trọng ở hàng tiền vệ. Chủ tịch Florentino Perez hy vọng tân binh sẽ nhanh chóng hòa nhập và trở thành trụ cột trong phần còn lại của mùa giải.\r\n\r\nHLV Ancelotti tỏ ra hài lòng với sự bổ sung này: 'Cậu ấy là một trong những tài năng trẻ xuất sắc nhất châu Âu, sở hữu kỹ thuật cá nhân điêu luyện và nhãn quan chiến thuật tuyệt vời. Tôi tin cậu ấy sẽ tỏa sáng tại Bernabeu'.",
+                anhnoibat = "../image/anhMaBao2.jpg",
+                theloai = 3,
+                ngaydang = new DateTime(2026, 4, 2),
+            });
+
+            baibao.Add(new article
+            {
+                mabaibao = 13,
+                tieude = "Bayern Munich tính 'cướp' mục tiêu 100 triệu euro của Arsenal",
+                tomtat = "HĐQT Bayern Munich đã lên kế hoạch chiêu mộ ngôi sao tấn công đang được Arsenal theo đuổi sát sao, với mức giá có thể lên tới 100 triệu euro.",
+                noidung = "Theo thông tin từ tờ Bild, Bayern Munich đang chuẩn bị bước vào cuộc đua giành chữ ký của tiền đạo cánh người Bồ Đào Nha, người cũng đang nằm trong tầm ngắm của Arsenal. Hùm xám xứ Bavaria sẵn sàng chi ra 100 triệu euro để có được sự phục vụ của cầu thủ này.\r\n\r\nHLV Vincent Kompany xem đây là ưu tiên hàng đầu trong kỳ chuyển nhượng mùa hè nhằm tăng cường sức mạnh cho hàng công. Bayern muốn có sự bổ sung chất lượng bên cạnh Harry Kane để duy trì sức cạnh tranh ở cả Bundesliga và Champions League.\r\n\r\nTuy nhiên, Arsenal cũng không dễ dàng bỏ cuộc. HLV Arteta đã xác định cầu thủ này là mục tiêu số một và sẵn sàng đáp ứng mọi yêu cầu từ phía CLB chủ quản.",
+                anhnoibat = "../image/anhMaBao3.jpg",
+                theloai = 4,
+                ngaydang = new DateTime(2026, 4, 3),
+            });
+
+            baibao.Add(new article
+            {
+                mabaibao = 14,
+                tieude = "Paris Saint-Germain hủy diệt Marseille 5-1 trong trận Le Classique",
+                tomtat = "PSG đã có chiến thắng hủy diệt trước đại kình địch Marseille ngay trên sân khách, qua đó củng cố vững chắc ngôi đầu bảng Ligue 1.",
+                noidung = "Paris Saint-Germain đã trình diễn một trong những màn trình diễn hay nhất mùa giải khi đè bẹp Marseille với tỷ số 5-1 ngay tại sân Velodrome. Bộ ba tấn công của PSG đã có một ngày thi đấu thăng hoa với những pha phối hợp đẹp mắt.\r\n\r\nNgay phút thứ 8, Ousmane Dembele đã mở tỷ số cho đội khách sau một pha solo tốc độ bên cánh phải. Đến phút 25, Bradley Barcola nhân đôi cách biệt. Hiệp một kết thúc với tỷ số 3-0 sau cú đánh đầu của trung vệ Marquinhos.\r\n\r\nSang hiệp hai, PSG tiếp tục duy trì sức ép. Randal Kolo Muani nâng tỷ số lên 4-0 trước khi Marseille có bàn danh dự. Goncalo Ramos ấn định chiến thắng 5-1 ở phút cuối trận. Chiến thắng này giúp PSG nới rộng khoảng cách lên thành 12 điểm so với đội nhì bảng.",
+                anhnoibat = "../image/anhMaBao4.jpg",
+                theloai = 5,
+                ngaydang = new DateTime(2026, 4, 5),
+            });
+
+            baibao.Add(new article
+            {
+                mabaibao = 15,
+                tieude = "Juventus trở lại đường đua Scudetto sau chiến thắng nghẹt thở trước Inter",
+                tomtat = "Juventus đã đánh bại Inter Milan với tỷ số 3-2 trong trận Derby d'Italia kịch tính, qua đó thu hẹp khoảng cách với ngôi đầu Serie A.",
+                noidung = "Trận Derby d'Italia giữa Juventus và Inter Milan đã diễn ra vô cùng kịch tính và hấp dẫn. Ngay phút thứ 5, Dusan Vlahovic đã đưa Juventus vươn lên dẫn trước bằng một cú volley đẹp mắt. Inter Milan nhanh chóng đáp trả với bàn gỡ hòa của Lautaro Martinez ở phút 18.\r\n\r\nHiệp hai chứng kiến sự bùng nổ của cả hai đội. Federico Chiesa tái lập thế dẫn bàn cho Juventus ở phút 52, nhưng Inter một lần nữa gỡ hòa nhờ công của Hakan Calhanoglu từ chấm phạt đền ở phút 68.\r\n\r\nKhi trận đấu tưởng chừng sẽ kết thúc với tỷ số hòa, thì đến phút 88, tiền vệ trẻ Nicolo Fagioli đã tỏa sáng với cú sút xa ngoạn mục ấn định chiến thắng 3-2 cho Juventus. Chiến thắng này giúp Bà đầm già thành Turin thu hẹp khoảng cách với Inter trên bảng xếp hạng xuống còn 3 điểm.",
+                anhnoibat = "../image/anhMaBao5.jpg",
+                theloai = 6,
+                ngaydang = new DateTime(2026, 4, 6),
+            });
+
+            baibao.Add(new article
+            {
+                mabaibao = 16,
+                tieude = "HLV Ten Hag bị sa thải sau chuỗi trận thất vọng của MU",
+                tomtat = "Ban lãnh đạo Manchester United đã chính thức sa thải HLV Erik ten Hag sau chuỗi 7 trận không thắng tại Premier League.",
+                noidung = "Manchester United đã chính thức chấm dứt hợp đồng với HLV Erik ten Hag sau chuỗi thành tích bết bát tại Premier League. Quyết định được đưa ra sau trận thua 0-3 trước Aston Villa, trận thua thứ 5 trong 7 trận gần nhất của Quỷ đỏ.\r\n\r\nNgười hâm mộ MU đã nhiều lần bày tỏ sự bất bình với lối chơi thiếu thuyết phục của đội bóng dưới thời Ten Hag. Dù đã được đầu tư mạnh mẽ trên thị trường chuyển nhượng, nhưng Manchester United vẫn thi đấu bạc nhược và hiện đang đứng ở vị trí thứ 12 trên bảng xếp hạng.\r\n\r\nCác ứng cử viên thay thế Ten Hag đã được liệt kê, bao gồm HLV Thomas Tuchel, HLV Roberto De Zerbi của Brighton và HLV Zinedine Zidane. Ban lãnh đạo MU dự kiến sẽ bổ nhiệm HLV mới trong vòng 48 giờ tới.\r\n\r\nCựu danh thủ Gary Neville nhận xét: 'MU cần một cuộc cách mạng thực sự, không chỉ thay HLV mà còn phải thay đổi tư duy từ trên xuống dưới'. Bài toán lớn nhất của MU lúc này là tìm ra người có đủ tầm vóc để đưa CLB trở lại đỉnh cao.",
+                anhnoibat = "../image/anhMaBao6.jpg",
+                theloai = 7,
+                ngaydang = new DateTime(2026, 4, 7),
+            });
+
+            baibao.Add(new article
+            {
+                mabaibao = 17,
+                tieude = "Việt Nam thắng Malaysia 2-0, mở toang cánh cửa dự Asian Cup",
+                tomtat = "ĐT Việt Nam đã có chiến thắng quan trọng 2-0 trước Malaysia nhờ các pha lập công của Tiến Linh và Hoàng Đức.",
+                noidung = "ĐT Việt Nam đã bước một chân vào VCK Asian Cup 2027 sau chiến thắng thuyết phục 2-0 trước Malaysia trên sân Mỹ Đình. Ngay từ những phút đầu tiên, các học trò của HLV Kim Sang Sik đã tràn lên tấn công và sớm có bàn mở tỷ số ở phút 12.\r\n\r\nNguyễn Tiến Linh đã có pha đánh đầu hiểm hóc từ quả tạt của Vũ Văn Thanh, làm tung lưới thủ môn Malaysia. Bàn thắng giúp tinh thần ĐT Việt Nam lên cao và liên tục tạo ra sức ép về phía khung thành đối phương.\r\n\r\nSang hiệp hai, Nguyễn Hoàng Đức nhân đôi cách biệt với một cú sút xa đẹp mắt từ ngoài vòng cấm ở phút 56. Chiến thắng này giúp ĐT Việt Nam vươn lên dẫn đầu bảng và gần như chắc suất tham dự VCK Asian Cup 2027. HLV Kim Sang Sik dành lời khen ngợi cho tinh thần thi đấu của các học trò.",
+                anhnoibat = "../image/anhMaBao7.jpg",
+                theloai = 1,
+                ngaydang = new DateTime(2026, 4, 8),
+            });
+
+            baibao.Add(new article
+            {
+                mabaibao = 18,
+                tieude = "Champions League: Barcelona ngược dòng ngoạn mục trước Dortmund",
+                tomtat = "Barcelona đã có màn lội ngược dòng không tưởng trước Dortmund tại tứ kết Champions League, thắng 4-2 sau khi bị dẫn trước 2 bàn.",
+                noidung = "Sân Camp Nou đã chứng kiến một trong những màn ngược dòng ấn tượng nhất trong lịch sử Champions League. Dortmund đã có hiệp một hoàn hảo khi dẫn trước Barcelona 2-0 nhờ các pha lập công của Adeyemi và Brandt.\r\n\r\nTuy nhiên, bước ngoặt trận đấu xảy ra ở đầu hiệp hai khi HLV Hansi Flick có những điều chỉnh chiến thuật hợp lý. Raphinha rút ngắn tỷ số xuống còn 1-2 ở phút 52, trước khi Lamine Yamal gỡ hòa 2-2 ở phút 67.\r\n\r\nCú đúp của Robert Lewandowski trong 10 phút cuối trận đã hoàn tất màn lội ngược dòng ngoạn mục cho Barcelona. Chiến thắng 4-2 giúp Barca chiếm lợi thế lớn trước trận lượt về tại Đức. HLV Flick không giấu nổi niềm tự hào: 'Đây là tinh thần Barcelona mà tôi muốn thấy'.",
+                anhnoibat = "../image/anhMaBao8.jpg",
+                theloai = 2,
+                ngaydang = new DateTime(2026, 4, 9),
+            });
+
+            baibao.Add(new article
+            {
+                mabaibao = 19,
+                tieude = "Lyon gây sốc với chiến thắng 4-0 trước PSG tại Ligue 1",
+                tomtat = "Olympique Lyon đã tạo nên cơn địa chấn tại Ligue 1 khi đè bẹp đội đầu bảng PSG với tỷ số 4-0 ngay trên sân nhà Groupama.",
+                noidung = "Olympique Lyon đã có một trong những chiến thắng vĩ đại nhất lịch sử CLB khi hủy diệt PSG với tỷ số 4-0. Alexandre Lacazette mở tỷ số cho Lyon ngay phút thứ 3 sau một pha phối hợp đẹp mắt. Rayan Cherki nhân đôi cách biệt ở phút 25 với một pha solo xuất thần.\r\n\r\nSang hiệp hai, Lyon tiếp tục duy trì sức ép. Corentin Tolisso ghi bàn thứ ba ở phút 58 trước khi Lacazette hoàn tất cú đúp ở phút 72, ấn định chiến thắng 4-0. Đây là trận thua đậm nhất của PSG dưới thời HLV Luis Enrique.\r\n\r\nChiến thắng này giúp Lyon vươn lên vị trí thứ 3 trên bảng xếp hạng, trong khi PSG dù thua vẫn đứng đầu. Tuy nhiên, khoảng cách đã bị thu hẹp xuống còn 7 điểm, khiến cuộc đua vô địch Ligue 1 trở nên hấp dẫn hơn bao giờ hết.",
+                anhnoibat = "../image/anhMaBao9.jpg",
+                theloai = 5,
+                ngaydang = new DateTime(2026, 4, 10),
+            });
+
+            baibao.Add(new article
+            {
+                mabaibao = 20,
+                tieude = "AC Milan chiêu mộ thành công 'người thừa' của Chelsea với giá 0 đồng",
+                tomtat = "AC Milan đã hoàn tất thương vụ chiêu mộ tiền vệ người Anh dưới dạng chuyển nhượng tự do sau khi anh bị Chelsea thanh lý hợp đồng.",
+                noidung = "AC Milan vừa có một phi vụ cực kỳ thông minh trên thị trường chuyển nhượng khi chiêu mộ thành công tiền vệ người Anh dưới dạng chuyển nhượng tự do. Cầu thủ này đã bị Chelsea thanh lý hợp đồng sớm do không nằm trong kế hoạch của HLV mới.\r\n\r\nTiền vệ 27 tuổi ký hợp đồng 3 năm với Rossoneri, kèm tùy chọn gia hạn thêm một năm. Anh được kỳ vọng sẽ lấp đầy khoảng trống mà Sandro Tonali để lại ở khu vực trung tuyến. HLV Conceicao đánh giá cao khả năng càn quét và chuyền dài của tân binh.\r\n\r\nGiám đốc thể thao Moncada của AC Milan chia sẻ: 'Đây là một cơ hội thị trường tuyệt vời. Chúng tôi có được một cầu thủ chất lượng cao mà không mất phí chuyển nhượng. Cậu ấy sẽ mang đến sự lựa chọn chất lượng cho hàng tiền vệ của chúng tôi'. Với sự bổ sung này, AC Milan hy vọng sẽ cạnh tranh sòng phẳng với Inter và Juventus trong cuộc đua Scudetto.",
+                anhnoibat = "../image/anhMaBao10.jpg",
+                theloai = 6,
+                ngaydang = new DateTime(2026, 4, 11),
+            });
+
             Application["article"] = baibao;
 
             List<user> u = new List<user>();

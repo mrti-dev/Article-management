@@ -118,24 +118,24 @@ namespace BTL.aspx
                 string heart = isFav ? "fa-solid" : "fa-regular";
 
                 container.InnerHtml += $@"
-                <div class='article-item'>
-                    <a class='title' href='detail.aspx?mabaibao={a.mabaibao}'>
+                <article class='article-item'>
+                    <a class='title' href='detail.aspx?mabaibao={a.mabaibao}' aria-label='Đọc bài: {a.tieude}'>
                         <div class='article-img'>
-                            <img src='{a.anhnoibat}' />
+                            <img src='{a.anhnoibat}' alt='{a.tieude}' loading='lazy' />
                         </div>
 
                         <div class='article-content'>
-                            <p class='date'>{a.ngaydang:dd/MM/yyyy}</p>
+                            <time class='date' datetime='{a.ngaydang:yyyy-MM-dd}'>{a.ngaydang:dd/MM/yyyy}</time>
                             <span>{a.tieude}</span>
                         </div>
                     </a>
 
                     <div class='save'>
-                        <button class='save' type='submit' name='save' value='{a.mabaibao}'>
+                        <button class='save' type='submit' name='save' value='{a.mabaibao}' aria-label='Yêu thích bài viết'>
                             <i class='{heart} fa-heart'></i>
                         </button>
                     </div>
-                </div>";
+                </article>";
             }
         }
 
@@ -162,24 +162,24 @@ namespace BTL.aspx
                 string heart = isFav ? "fa-solid" : "fa-regular";
 
                 container.InnerHtml += $@"
-                <div class='article-item'>
-                    <a class='title' href='detail.aspx?mabaibao={a.mabaibao}'>
+                <article class='article-item'>
+                    <a class='title' href='detail.aspx?mabaibao={a.mabaibao}' aria-label='Đọc bài: {a.tieude}'>
                         <div class='article-img'>
-                            <img src='{a.anhnoibat}' />
+                            <img src='{a.anhnoibat}' alt='{a.tieude}' loading='lazy' />
                         </div>
 
                         <div class='article-content'>
-                            <p class='date'>{a.ngaydang:dd/MM/yyyy}</p>
+                            <time class='date' datetime='{a.ngaydang:yyyy-MM-dd}'>{a.ngaydang:dd/MM/yyyy}</time>
                             <span>{a.tieude}</span>
                         </div>
                     </a>
 
                     <div class='save'>
-                        <button class='save' type='submit' name='save' value='{a.mabaibao}'>
+                        <button class='save' type='submit' name='save' value='{a.mabaibao}' aria-label='Yêu thích bài viết'>
                             <i class='{heart} fa-heart'></i>
                         </button>
                     </div>
-                </div>";
+                </article>";
             }
         }
 
@@ -201,30 +201,30 @@ namespace BTL.aspx
             //TIN NỔI BẬT (TRÁI)
             var first = ds[0];
 
-            featured.InnerHtml = $@"
-            <div class='featured-item'>
-                <a href='detail.aspx?mabaibao={first.mabaibao}' class='title'>
-                    <img src='{first.anhnoibat}' />
+                featured.InnerHtml = $@"
+            <article class='featured-item'>
+                <a href='detail.aspx?mabaibao={first.mabaibao}' class='title' aria-label='Đọc bài: {first.tieude}'>
+                    <img src='{first.anhnoibat}' alt='{first.tieude}' loading='lazy' />
                     <div class='content'>
-                        <p class='date'>{first.ngaydang:dd/MM/yyyy}</p>
+                        <time class='date' datetime='{first.ngaydang:yyyy-MM-dd}'>{first.ngaydang:dd/MM/yyyy}</time>
                         <span>{first.tieude}</span>
                     </div>
                 </a>
-            </div>";
+            </article>";
 
             //TIN BÊN PHẢI 
             foreach (var a in ds.Skip(1).Take(4))
             {
                 topRight.InnerHtml += $@"
-                <div class='small-item'>
-                    <a href='detail.aspx?mabaibao={a.mabaibao}'>
-                        <img src='{a.anhnoibat}' />
+                <article class='small-item'>
+                    <a href='detail.aspx?mabaibao={a.mabaibao}' aria-label='Đọc bài: {a.tieude}'>
+                        <img src='{a.anhnoibat}' alt='{a.tieude}' loading='lazy' />
                         <div>
-                            <p class='date'>{a.ngaydang:dd/MM/yyyy}</p>
+                            <time class='date' datetime='{a.ngaydang:yyyy-MM-dd}'>{a.ngaydang:dd/MM/yyyy}</time>
                             <span>{a.tieude}</span>
                         </div>
                     </a>
-                </div>";
+                </article>";
             }
 
             // GRID 2x2 
@@ -234,20 +234,20 @@ namespace BTL.aspx
                 string heartF = isFavF ? "fa-solid" : "fa-regular";
 
                 articleList.InnerHtml += $@"
-                <div class='grid-item'>
-                    <a href='detail.aspx?mabaibao={a.mabaibao}'>
-                        <img src='{a.anhnoibat}' />
+                <article class='grid-item'>
+                    <a href='detail.aspx?mabaibao={a.mabaibao}' aria-label='Đọc bài: {a.tieude}'>
+                        <img src='{a.anhnoibat}' alt='{a.tieude}' loading='lazy' />
                         <div>
-                            <p class='date'>{a.ngaydang:dd/MM/yyyy}</p>
+                            <time class='date' datetime='{a.ngaydang:yyyy-MM-dd}'>{a.ngaydang:dd/MM/yyyy}</time>
                             <span>{a.tieude}</span>
                         </div>
                     </a>
                 <div class='save'>
-                    <button class='save' type='submit' name='save' value='{a.mabaibao}'>
+                    <button class='save' type='submit' name='save' value='{a.mabaibao}' aria-label='Yêu thích bài viết'>
                         <i class='{heartF} fa-heart'></i>
                     </button>
                 </div>
-                </div>";
+                </article>";
             }
         }
 
@@ -287,16 +287,16 @@ namespace BTL.aspx
 
                         Div2.InnerHtml += $@"
                         <div class='category-item'>
-                            <a href='detail.aspx?mabaibao={a.mabaibao}'>
-                                <img src='{a.anhnoibat}' />
+                            <a href='detail.aspx?mabaibao={a.mabaibao}' aria-label='Đọc bài: {a.tieude}'>
+                                <img src='{a.anhnoibat}' alt='{a.tieude}' loading='lazy' />
 
                                 <div class='content'>
-                                    <p class='date'>{a.ngaydang:dd/MM/yyyy}</p>
+                                    <time class='date' datetime='{a.ngaydang:yyyy-MM-dd}'>{a.ngaydang:dd/MM/yyyy}</time>
                                     <span>{a.tieude}</span>
                                 </div>
                             </a>
                             <div class='save'>
-                                <button class='save' type='submit' name='save' value='{a.mabaibao}'>
+                                <button class='save' type='submit' name='save' value='{a.mabaibao}' aria-label='Yêu thích bài viết'>
                                     <i class='{heart} fa-heart'></i>
                                 </button>
                             </div>

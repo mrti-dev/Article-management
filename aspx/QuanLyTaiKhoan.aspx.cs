@@ -168,12 +168,12 @@ namespace BTL.aspx
 
                 // Sửa
                 row += "<td>";
-                row += "<button type='submit' name='edit' value='" + u.taikhoan + "'>Sửa</button>";
+                row += "<button type='submit' name='edit' value='" + u.taikhoan + "' aria-label='Sửa tài khoản " + u.taikhoan + "'><i class='fa-regular fa-pen-to-square'></i> Sửa</button>";
                 row += "</td>";
 
                 // Xóa
                 row += "<td>";
-                row += "<button type='submit' name='delete' value='" + u.taikhoan + "'>Xóa</button>";
+                row += "<button type='submit' name='delete' value='" + u.taikhoan + "' aria-label='Xóa tài khoản " + u.taikhoan + "' onclick='return confirm(\"Bạn có chắc muốn xóa tài khoản này?\")'><i class='fa-regular fa-trash-can'></i> Xóa</button>";
                 row += "</td>";
                 row += "</tr>";
 
